@@ -13,7 +13,6 @@ nginx_analyzer/
 │   └── analyze.sh   ← Script d'analyse Bash
 ├── logs/
 │   └── access.log   ← Fichier de log de démonstration
-└── results/         ← Dossier pour les exports
 ```
 
 ## Démarrage rapide
